@@ -92,7 +92,7 @@ const printFirst = (arr = [50, 60, 70, 80, 90]) => {
 
 // 11)შექმენი ფუნქცია printLast(arr), რომელიც დაბეჭდავს სიის ბოლო ელემენტს.
 const printLast = (arr = [50, 60, 70, 80, 90]) => {
-    return arr[4]
+    return arr[arr.length -1]
 }
 // 12)შექმენი ფუნქცია printSecond(arr), რომელიც დაბეჭდავს მეორე ელემენტს.
 const printSecond = (arr = [50, 60, 70, 80, 90]) => {
@@ -100,12 +100,12 @@ const printSecond = (arr = [50, 60, 70, 80, 90]) => {
 }
 // 13)შექმენი ფუნქცია changeFirst(arr), რომელიც პირველ ელემენტს შეცვლის "Hello"-ით და დაბეჭდავს სიას.
 const changeFirst = (arr) = (arr = [50, 60, 70, 80, 90]) => {
-    arr[1]=43
-    return arr[1]
+    arr[0]=43
+    return arr[0]
 }
 // 14)შექმენი ფუნქცია changeLast(arr), რომელიც ბოლო ელემენტს შეცვლის "Goodbye"-ით.
 const changeLast = (arr) = (arr = [50, 60, 70, 80, 90]) => {
-    arr[4]=74
+    arr[arr.length -1]=74
     return arr[4]
 }
 // 15)შექმენი ფუნქცია რომელსაც გადაეცემა სია და დაბეჭდავს სიის სიგრძეს
