@@ -59,9 +59,9 @@ console.log(Declaration5())
 // მასივზე
 // სტრინგზე
 // რიცხვზე
-const Declaration6 = (array,value) => {
+const Declaration6 = (value) => {
     
-    return array.isarray(value)
+    return array.isArray(value)
 }
 
 console.log(Declaration6())
@@ -88,7 +88,7 @@ console.log(Declaration7)
 // დაბეჭდოს საბოლოო მასივი.
 const Declaration8 = (array,value) => {
     array.unshift(value)
-    array.shift
+    array.shift()
     return array
 }
 
@@ -116,4 +116,4 @@ const Declaration9 = (array,value) => {
     return array.isArray(value)
 }
 
-console.log(Declaration9)
+console.log(Declaration9())
