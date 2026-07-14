@@ -95,11 +95,11 @@ console.log(removeMiddle())
 // ["A", "B", "C", "D", "E"]
 const insertElement = (index, value) =>{
     const letters = ["A", "B", "D", "E"]
-    letters.splice(2,index,value)
+    letters.splice(1,index,value)
     return letters 
 }
 
-console.log(removeMiddle(3,"C"))
+console.log(removeMiddle(0,"C"))
 // 9. slice()
 
 // შექმენი ფუნქცია copyPart(arr), რომელიც დააბრუნებს მხოლოდ მეორე, მესამე და მეოთხე ელემენტებს.
@@ -108,7 +108,7 @@ console.log(removeMiddle(3,"C"))
 
 const copyPartcopyPart = () =>{
     const letters = ["A", "B", "D", "E"]
-    letters.slice(3,5)
+    letters.slice(2,4)
     return letters 
 }
 
@@ -134,7 +134,7 @@ console.log(copyPart())
 // "JavaScript is awesome"
 const copyPartt = () =>{
     const words = ["JavaScript", "is", "awesome"];
-    const leb = words.join()
+    const leb = words.join(" ")
     return leb
 }
 
@@ -146,13 +146,13 @@ console.log(copyPartt())
 // const numbers = [5, 10, 15, 20, 25];
 
 const removeByValue=(value,index)=>{
-    index = indexOf(value)
     const numbers = [5, 10, 15, 20, 25]
-    numbers.slice(index)
+    let index = numbers.indexOf(value)
+    numbers.splice(index,1)
     return numbers
 }
 
-console.log(removeByValue(34,3))
+console.log(removeByValue(15,3))
 
 // 13)შექმენი ფუნქცია splitWords(text), რომელიც წინადადებას დაყოფს სიტყვების მასივად.
 
@@ -168,3 +168,4 @@ const splitWords=(text)=>{
 }
 
 console.log(splitWords("JavaScript is awesome"))
+
