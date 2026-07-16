@@ -119,3 +119,49 @@ const words=(textxt)=>{
 console.log(words(["me", "var", "shen","ara"]))
 
 // ================================================
+
+const words=(text)=>{
+    let ll = text.toSpliced(1,2)
+    return ll
+}
+
+console.log(words(["me", "var", "shen","ara"]))
+
+const words=(textxt)=>{
+    let ll = text.toSpliced(1,2,"ololololo")
+    return ll
+}
+
+console.log(words(["me", "var", "shen","ara"]))
+
+// =================================================================
+
+const words=(text)=>{
+    let ll = ["46456456",46456456]
+    return ll.includes(text)
+}
+
+console.log(words("ara"))
+
+const words=(text)=>{
+    let ll = ["466",466]
+    return ll.includes(text)
+}
+
+console.log(words("ara"))
+
+// ============================================================
+
+const words=(text)=>{
+    let ll = ["46456456",46456456]
+    return ll.concat(text)
+}
+
+console.log(words(["asdfb",9098,"koko"]))
+
+const words=(text)=>{
+    let ll = ["baroon",4]
+    return ll.concat(text)
+}
+
+console.log(words(["afb",98,"ko"]))
