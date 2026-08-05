@@ -19,7 +19,7 @@ for(let i = 0;i<numbers2.length;i++){
 
 console.log(sum2)
 // 3)შექმენი სია სახელებით,შენი დავალებაა იპოვო სიაში მყოფი ელემენტების სიგრძეების ჯამი
-const numbers3 = [2,5,8]
+const numbers3 = ["mero","gio","mindia"]
 let sum3 = 0
 for(let i = 0;i<numbers3.length;i++){
     sum3 += numbers3[i].length
@@ -59,7 +59,7 @@ for(let i = 1;i<array4.length;i++){
 const numbers1212 = [2,5,8]
 let sum100 = 0
 for(let i = 0;i<numbers1212.length;i++){
-        sum100 += numbers1212[i]*numbers1212[i]
+        sum100 += numbers1212[i]*numbers1212[i]*numbers1212[i]
 }
 
 console.log(sum100)
